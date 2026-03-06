@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background -->
+    <color name="bg_dark">#121212</color>
+
+    <!-- Primary Theme Colors -->
+    <color name="primary">#1E1E2E</color>
+    <color name="primaryVariant">#252535</color>
+    <color name="accent">#4F8CFF</color>
+    <color name="accent_blue">#4F8CFF</color>
+
+    <!-- Card -->
+    <color name="card_dark">#2A2A3C</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="soft_text">#B0B0C3</color>
+
+</resources>
